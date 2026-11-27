@@ -1,5 +1,3 @@
-# Antonin Picard
-
 **Étudiant à 42 Lyon** · Linux embarqué · Programmation bas niveau
 
 <a href="http://antoninpicard.com">
